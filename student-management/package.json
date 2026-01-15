@@ -1,0 +1,17 @@
+{
+  "name": "student-management",
+  "version": "1.0.0",
+  "description": "A Student Management System using Node.js and Express",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
